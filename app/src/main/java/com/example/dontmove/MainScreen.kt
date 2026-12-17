@@ -1,0 +1,57 @@
+package com.example.dontmove
+
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
+@Composable
+fun MainScreen(onStartGame: () -> Unit, modifier: Modifier = Modifier) {
+    var showRules by remember { mutableStateOf(false) }
+
+    Column(
+        modifier = modifier.verticalScroll(rememberScrollState()).padding(24.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.spacedBy(24.dp, Alignment.CenterVertically)
+    ) {
+        Text("dontmove", fontSize = 42.sp, fontWeight = FontWeight.Black)
+        Text("무궁화꽃이 피었습니다", style = MaterialTheme.typography.titleMedium)
+        Text(
+            "술래가 돌아보면 멈춰!\n30초 안에 결승선을 통과하세요.",
+            textAlign = TextAlign.Center
+        )
+        Button(onClick = onStartGame, modifier = Modifier.fillMaxWidth()) {
+            Text("게임 시작")
+        }
+        OutlinedButton(onClick = { showRules = true }, modifier = Modifier.fillMaxWidth()) {
+            Text("게임 방법")
+        }
+    }
+
+    if (showRules) {
+        AlertDialog(
+            onDismissRequest = { showRules = false },
+            title = { Text("게임 방법") },
+            text = {
+                Text(
+                    "1. 3초 카운트다운 후 게임이 시작됩니다.\n\n" +
+                        "2. 술래가 나무를 바라보면 이동 버튼을 길게 눌러 전진하세요.\n\n" +
+                        "3. 술래가 돌아보면 손을 떼세요. 움직이면 패배합니다.\n\n" +
+                        "4. 30초 안에 결승선에 도착하면 승리합니다.\n\n" +
+                        "5. 일시정지 후 계속할 수 있습니다.",
+                    modifier = Modifier.heightIn(max = 360.dp).verticalScroll(rememberScrollState())
+                )
+            },
+            confirmButton = {
+                TextButton(onClick = { showRules = false }) { Text("확인") }
+            }
+        )
+    }
+}
