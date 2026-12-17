@@ -13,9 +13,9 @@ import kotlin.math.min
 
 // 이 컴포저블은 전달받은 위치를 그리기만 하고 게임 상태를 직접 변경하지 않는다.
 @Composable
-fun GameField(playerPosition: Float, modifier: Modifier = Modifier) {
+fun GameField(playerPosition: Float, isSeekerLooking: Boolean, modifier: Modifier = Modifier) {
     Canvas(modifier.semantics {
-        contentDescription = "운동장. 위쪽 나무와 술래 아래 결승선, 아래쪽 출발선. 이동 진행률 ${(playerPosition * 100).toInt()}퍼센트"
+        contentDescription = (if (isSeekerLooking) "술래 앞모습, 이동 금지. " else "술래 뒷모습, 이동 가능. ") + "운동장. 위쪽 나무와 술래 아래 결승선, 아래쪽 출발선. 이동 진행률 ${(playerPosition * 100).toInt()}퍼센트"
     }) {
         val w = size.width
         val h = size.height
@@ -37,7 +37,9 @@ fun GameField(playerPosition: Float, modifier: Modifier = Modifier) {
             }
         }
         drawPixelArt(treePixels, centerX, h * 0.03f, unit, treePalette)
-        drawPixelArt(seekerBackPixels, centerX, h * 0.30f - 16 * unit, unit, characterPalette)
+        // 같은 위치에서 얼굴과 옷 무늬가 다른 도트를 선택해 앞뒤를 구별한다.
+        val seekerPixels = if (isSeekerLooking) seekerFrontPixels else seekerBackPixels
+        drawPixelArt(seekerPixels, centerX, h * 0.30f - 16 * unit, unit, characterPalette)
         drawRect(Color.White, Offset(w * 0.06f, finishY), Size(w * 0.88f, unit * 2))
         // 결승선은 체크 무늬, 출발선은 흰색 실선으로 구별한다.
         for (index in 0..15) {
@@ -71,7 +73,7 @@ private fun DrawScope.drawPixelArt(
 private val characterPalette = mapOf(
     'H' to Color(0xFF382B26), 'S' to Color(0xFFF0BD8B),
     'B' to Color(0xFF356AB7), 'R' to Color(0xFFB95343),
-    'P' to Color(0xFF303D54), 'W' to Color(0xFFF9EED4)
+    'P' to Color(0xFF303D54), 'W' to Color(0xFFF9EED4), 'E' to Color(0xFF191919)
 )
 private val treePalette = mapOf(
     'L' to Color(0xFF47753C), 'G' to Color(0xFF628F45), 'T' to Color(0xFF805131)
@@ -79,6 +81,11 @@ private val treePalette = mapOf(
 private val playerPixels = listOf(
     "..HHHH..", ".HHHHHH.", ".HSSSSH.", "..SSSS..",
     "..BBBB..", ".BBBBBB.", "S.BBBB.S", "S.BBBB.S",
+    "..PPPP..", "..P..P..", "..P..P..", ".WW..WW."
+)
+private val seekerFrontPixels = listOf(
+    "..HHHH..", ".HHHHHH.", ".HSEESH.", "..SSSS..",
+    "..RWWR..", ".RRWWRR.", "S.RRRR.S", "S.RRRR.S",
     "..PPPP..", "..P..P..", "..P..P..", ".WW..WW."
 )
 private val seekerBackPixels = listOf(

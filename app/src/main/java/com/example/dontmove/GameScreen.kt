@@ -9,6 +9,7 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.onClick
 import androidx.compose.ui.semantics.role
@@ -18,13 +19,45 @@ import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
+import kotlin.random.Random
 
 @Composable
 fun GameScreen(onBackToMain: () -> Unit, modifier: Modifier = Modifier) {
     // 0은 출발선, 1은 결승선이다. 화면의 실제 크기와 이동 상태를 분리한다.
     var playerPosition by remember { mutableStateOf(0f) }
     var isMoving by remember { mutableStateOf(false) }
+    // false는 나무를 보는 뒷모습, true는 플레이어를 보는 앞모습이다.
+    var isSeekerLooking by remember { mutableStateOf(false) }
     val reachedFinish = playerPosition >= 1f
+
+    // 방향 자체를 key로 쓰지 않아 방향 전환마다 코루틴이 재시작되지 않는다.
+    // 이동 버튼과 독립적으로 실행되며 결승선 도착 또는 화면 이탈 시 멈춘다.
+    LaunchedEffect(reachedFinish) {
+        if (reachedFinish) return@LaunchedEffect
+        val tag = "DontMove_Seeker"
+        isSeekerLooking = false
+        Log.d(tag, "START looking=$isSeekerLooking")
+        try {
+            while (isActive) {
+                // 이동 가능 시간은 1.5~3초, 이동 금지 시간은 1~2초다.
+                val waitMillis = if (isSeekerLooking) {
+                    Random.nextLong(1000L, 2001L)
+                } else {
+                    Random.nextLong(1500L, 3001L)
+                }
+                Log.d(tag, "WAIT looking=$isSeekerLooking durationMs=$waitMillis")
+                delay(waitMillis)
+                if (playerPosition >= 1f) break
+                isSeekerLooking = !isSeekerLooking
+                Log.d(tag, "TURN looking=$isSeekerLooking")
+            }
+        } catch (cancelled: CancellationException) {
+            Log.d(tag, "CANCELLED looking=$isSeekerLooking")
+            throw cancelled
+        } finally {
+            Log.d(tag, "END looking=$isSeekerLooking")
+        }
+    }
 
     // 누름 상태가 바뀌면 이전 작업을 취소한다. 화면 이탈 시에도 자동 취소된다.
     LaunchedEffect(isMoving) {
@@ -36,6 +69,7 @@ fun GameScreen(onBackToMain: () -> Unit, modifier: Modifier = Modifier) {
             var lastLogTime = previousTime
             while (isActive && playerPosition < 1f) {
                 delay(16)
+                if (!isMoving) break
                 val now = SystemClock.elapsedRealtime()
                 // 실제 경과 시간을 이용해 기기 속도에 따른 이동 속도 차이를 줄인다.
                 val elapsedSeconds = (now - previousTime).coerceAtMost(100L) / 1000f
@@ -68,8 +102,20 @@ fun GameScreen(onBackToMain: () -> Unit, modifier: Modifier = Modifier) {
             Text("남은 시간  00:30", style = MaterialTheme.typography.titleMedium)
             OutlinedButton(onClick = {}, enabled = false) { Text("일시정지") }
         }
-        Text(if (reachedFinish) "결승선 도착 · 이동 연습 완료" else "● 이동 가능")
-        GameField(playerPosition = playerPosition, modifier = Modifier.fillMaxWidth().weight(1f))
+        Text(
+            text = when {
+                reachedFinish -> "결승선 도착 · 이동 연습 완료"
+                isSeekerLooking -> "● 이동 금지 · 술래가 보고 있어요!"
+                else -> "● 이동 가능 · 술래가 나무를 보고 있어요"
+            },
+            color = if (!reachedFinish && isSeekerLooking) Color(0xFFB3261E) else Color(0xFF237538),
+            style = MaterialTheme.typography.labelLarge
+        )
+        GameField(
+            playerPosition = playerPosition,
+            isSeekerLooking = isSeekerLooking,
+            modifier = Modifier.fillMaxWidth().weight(1f)
+        )
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
             Text("출발선 → 결승선", style = MaterialTheme.typography.labelMedium)
             Text("${(playerPosition * 100).toInt()}%", style = MaterialTheme.typography.labelMedium)
@@ -102,7 +148,7 @@ fun GameScreen(onBackToMain: () -> Unit, modifier: Modifier = Modifier) {
                 Text(if (reachedFinish) "결승선 도착!" else if (isMoving) "이동 중 · 손을 떼면 정지" else "길게 눌러 이동하기")
             }
         }
-        Text("이동 연습 단계 · 타이머와 술래 동작은 이후 추가", style = MaterialTheme.typography.labelSmall)
+        Text("술래 전환 연습 · 적발 판정과 타이머는 다음 단계에서 추가", style = MaterialTheme.typography.labelSmall)
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             TextButton(onClick = { isMoving = false; playerPosition = 0f }) { Text("처음 위치로") }
             TextButton(onClick = { isMoving = false; onBackToMain() }) { Text("메인 화면으로") }
