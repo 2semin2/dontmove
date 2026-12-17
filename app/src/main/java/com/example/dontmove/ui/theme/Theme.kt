@@ -1,58 +1,38 @@
 package com.example.dontmove.ui.theme
 
-import android.app.Activity
-import android.os.Build
-import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.shape.CutCornerShape
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.darkColorScheme
-import androidx.compose.material3.dynamicDarkColorScheme
-import androidx.compose.material3.dynamicLightColorScheme
+import androidx.compose.material3.Shapes
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.unit.dp
 
-private val DarkColorScheme = darkColorScheme(
-    primary = Purple80,
-    secondary = PurpleGrey80,
-    tertiary = Pink80
-)
-
-private val LightColorScheme = lightColorScheme(
-    primary = Purple40,
-    secondary = PurpleGrey40,
-    tertiary = Pink40
-
-    /* Other default colors to override
-    background = Color(0xFFFFFBFE),
-    surface = Color(0xFFFFFBFE),
-    onPrimary = Color.White,
-    onSecondary = Color.White,
-    onTertiary = Color.White,
-    onBackground = Color(0xFF1C1B1F),
-    onSurface = Color(0xFF1C1B1F),
-    */
+// 게임의 운동장 색상을 시스템 배경화면과 무관하게 유지한다.
+private val PlaygroundColors = lightColorScheme(
+    primary = Color(0xFF365D40), onPrimary = Color(0xFFFFF8E7),
+    secondary = Color(0xFF765432), onSecondary = Color.White,
+    tertiary = Color(0xFF9A462E), onTertiary = Color.White,
+    background = Color(0xFFF5EBD5), onBackground = Color(0xFF302E26),
+    surface = Color(0xFFFFF8E7), onSurface = Color(0xFF302E26),
+    surfaceVariant = Color(0xFFE4D7BB), onSurfaceVariant = Color(0xFF514C3E),
+    outline = Color(0xFF8B795C), error = Color(0xFFB3261E)
 )
 
 @Composable
-fun DontmoveTheme(
-    darkTheme: Boolean = isSystemInDarkTheme(),
-    // Dynamic color is available on Android 12+
-    dynamicColor: Boolean = true,
-    content: @Composable () -> Unit
-) {
-    val colorScheme = when {
-        dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S -> {
-            val context = LocalContext.current
-            if (darkTheme) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
-        }
-
-        darkTheme -> DarkColorScheme
-        else -> LightColorScheme
-    }
-
+fun DontmoveTheme(content: @Composable () -> Unit) {
     MaterialTheme(
-        colorScheme = colorScheme,
-        typography = Typography,
+        colorScheme = PlaygroundColors,
+        typography = Typography.copy(
+            titleLarge = Typography.titleLarge.copy(fontFamily = FontFamily.Monospace),
+            labelLarge = Typography.labelLarge.copy(fontFamily = FontFamily.Monospace)
+        ),
+        shapes = Shapes(
+            extraSmall = CutCornerShape(2.dp), small = CutCornerShape(3.dp),
+            medium = CutCornerShape(4.dp), large = CutCornerShape(6.dp),
+            extraLarge = CutCornerShape(8.dp)
+        ),
         content = content
     )
 }

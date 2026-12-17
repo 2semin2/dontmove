@@ -3,6 +3,11 @@ package com.example.dontmove
 import android.os.SystemClock
 import android.util.Log
 import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.border
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -218,8 +223,11 @@ private fun GameSession(onBackToMain: () -> Unit, onGameFinished: (GameResult) -
         else -> Color(0xFF237538)
     }
 
+    // 공간이 부족하거나 글자가 커지면 스크롤한다. 조작 버튼의 크기는 유지한다.
+    BoxWithConstraints(modifier = modifier) {
+    val fieldHeight = (maxHeight - 300.dp).coerceIn(180.dp, 680.dp)
     Column(
-        modifier = modifier.padding(horizontal = 16.dp, vertical = 8.dp),
+        modifier = Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 8.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(8.dp)
     ) {
@@ -236,7 +244,13 @@ private fun GameSession(onBackToMain: () -> Unit, onGameFinished: (GameResult) -
         GameField(
             playerPosition = playerPosition,
             isSeekerLooking = isSeekerLooking,
-            modifier = Modifier.fillMaxWidth().weight(1f)
+            modifier = Modifier.widthIn(max = 520.dp).fillMaxWidth().height(fieldHeight).border(3.dp, MaterialTheme.colorScheme.outline, MaterialTheme.shapes.medium).clip(MaterialTheme.shapes.medium)
+        )
+        LinearProgressIndicator(
+            progress = { playerPosition },
+            modifier = Modifier.fillMaxWidth().height(6.dp),
+            color = MaterialTheme.colorScheme.primary,
+            trackColor = MaterialTheme.colorScheme.surfaceVariant
         )
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
             Text("출발선 → 결승선", style = MaterialTheme.typography.labelMedium)
@@ -295,6 +309,8 @@ private fun GameSession(onBackToMain: () -> Unit, onGameFinished: (GameResult) -
         }
         TextButton(onClick = { isMoving = false; onBackToMain() }) { Text("메인 화면으로") }
     }
+
+    } // BoxWithConstraints
 
     if (isPaused && gameResult == null) {
         AlertDialog(

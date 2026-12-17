@@ -1,6 +1,8 @@
 package com.example.dontmove
 
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
@@ -19,18 +21,26 @@ fun MainScreen(onStartGame: () -> Unit, modifier: Modifier = Modifier) {
     Column(
         modifier = modifier.verticalScroll(rememberScrollState()).padding(24.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(24.dp, Alignment.CenterVertically)
+        verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically)
     ) {
-        Text("dontmove", fontSize = 42.sp, fontWeight = FontWeight.Black)
+                Text("PLAYGROUND / 01", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.secondary)
+        Text("dontmove", fontSize = 42.sp, fontWeight = FontWeight.Black, fontFamily = FontFamily.Monospace)
         Text("무궁화꽃이 피었습니다", style = MaterialTheme.typography.titleMedium)
+        Surface(
+            modifier = Modifier.widthIn(max = 420.dp).fillMaxWidth(),
+            border = BorderStroke(3.dp, MaterialTheme.colorScheme.outline),
+            shape = MaterialTheme.shapes.medium
+        ) {
+            GameField(playerPosition = 0.1f, isSeekerLooking = false, modifier = Modifier.height(200.dp))
+        }
         Text(
             "술래가 돌아보면 멈춰!\n30초 안에 결승선을 통과하세요.",
             textAlign = TextAlign.Center
         )
-        Button(onClick = onStartGame, modifier = Modifier.fillMaxWidth()) {
+        Button(onClick = onStartGame, modifier = Modifier.widthIn(max = 420.dp).fillMaxWidth().heightIn(min = 52.dp)) {
             Text("게임 시작")
         }
-        OutlinedButton(onClick = { showRules = true }, modifier = Modifier.fillMaxWidth()) {
+        OutlinedButton(onClick = { showRules = true }, modifier = Modifier.widthIn(max = 420.dp).fillMaxWidth().heightIn(min = 52.dp)) {
             Text("게임 방법")
         }
     }

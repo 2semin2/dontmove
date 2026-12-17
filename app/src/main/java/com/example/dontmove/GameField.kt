@@ -19,9 +19,9 @@ fun GameField(playerPosition: Float, isSeekerLooking: Boolean, modifier: Modifie
     }) {
         val w = size.width
         val h = size.height
-        val unit = min(w / 96f, h / 112f)
+        val unit = min(w / 64f, h / 90f)
         val centerX = w / 2f
-        val finishY = h * 0.32f
+        val finishY = h * 0.36f
         val startY = h * 0.89f
         drawRect(Color(0xFFE4C992))
         // 잔디 테두리와 운동장의 작은 모래 알갱이도 사각형으로 그린다.
@@ -36,10 +36,19 @@ fun GameField(playerPosition: Float, isSeekerLooking: Boolean, modifier: Modifie
                 )
             }
         }
-        drawPixelArt(treePixels, centerX, h * 0.03f, unit, treePalette)
+        // 나무 옆 울타리와 운동장 트랙을 그려 학교 운동장 분위기를 만든다.
+        for (index in 0..12) {
+            val x = w * (0.08f + index * 0.07f)
+            drawRect(Color(0xFFB58A56), Offset(x, h * 0.08f), Size(unit, h * 0.08f))
+        }
+        drawRect(Color(0xFF926A43), Offset(w * 0.06f, h * 0.11f), Size(w * 0.88f, unit))
+        for (lane in listOf(0.28f, 0.72f)) {
+            drawRect(Color(0xFFF6E8C8), Offset(w * lane, finishY), Size(unit * 0.5f, startY - finishY))
+        }
+        drawPixelArt(treePixels, centerX, h * 0.025f, unit, treePalette)
         // 같은 위치에서 얼굴과 옷 무늬가 다른 도트를 선택해 앞뒤를 구별한다.
         val seekerPixels = if (isSeekerLooking) seekerFrontPixels else seekerBackPixels
-        drawPixelArt(seekerPixels, centerX, h * 0.30f - 16 * unit, unit, characterPalette)
+        drawPixelArt(seekerPixels, centerX, h * 0.19f, unit, characterPalette)
         drawRect(Color.White, Offset(w * 0.06f, finishY), Size(w * 0.88f, unit * 2))
         // 결승선은 체크 무늬, 출발선은 흰색 실선으로 구별한다.
         for (index in 0..15) {
@@ -52,7 +61,9 @@ fun GameField(playerPosition: Float, isSeekerLooking: Boolean, modifier: Modifie
         drawRect(Color.White, Offset(w * 0.06f, startY), Size(w * 0.88f, unit * 2))
         // 발 위치를 선에 맞춘다. 정규화된 진행률 덕분에 모든 화면에서 같은 경로를 이동한다.
         val feetY = startY + (finishY - startY) * playerPosition.coerceIn(0f, 1f)
-        drawPixelArt(playerPixels, centerX, feetY - playerPixels.size * unit, unit, characterPalette)
+        // 위치 변화에 맞춰 두 발 모양을 교대한다. 별도의 애니메이션 코루틴은 필요 없다.
+        val walkingPixels = if ((playerPosition * 70).toInt() % 2 == 0) playerPixels else playerStepPixels
+        drawPixelArt(walkingPixels, centerX, feetY - walkingPixels.size * unit, unit, characterPalette)
     }
 }
 
@@ -82,6 +93,9 @@ private val playerPixels = listOf(
     "..HHHH..", ".HHHHHH.", ".HSSSSH.", "..SSSS..",
     "..BBBB..", ".BBBBBB.", "S.BBBB.S", "S.BBBB.S",
     "..PPPP..", "..P..P..", "..P..P..", ".WW..WW."
+)
+private val playerStepPixels = playerPixels.dropLast(3) + listOf(
+    ".PP..P..", ".P...PP.", ".WW...WW"
 )
 private val seekerFrontPixels = listOf(
     "..HHHH..", ".HHHHHH.", ".HSEESH.", "..SSSS..",

@@ -1,6 +1,8 @@
 package com.example.dontmove
 
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
@@ -31,15 +33,28 @@ fun ResultScreen(
     Column(
         modifier = modifier.verticalScroll(rememberScrollState()).padding(24.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(24.dp, Alignment.CenterVertically)
+        verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically)
     ) {
         Text("dontmove", style = MaterialTheme.typography.titleLarge)
+        Text(if (isWin) "CLEAR!" else "GAME OVER", fontFamily = FontFamily.Monospace, color = MaterialTheme.colorScheme.secondary)
+        Surface(
+            modifier = Modifier.widthIn(max = 420.dp).fillMaxWidth(),
+            border = BorderStroke(3.dp, MaterialTheme.colorScheme.outline),
+            shape = MaterialTheme.shapes.medium
+        ) {
+            GameField(
+                playerPosition = if (isWin) 1f else 0.25f,
+                isSeekerLooking = result == GameResult.CAUGHT,
+                modifier = Modifier.height(160.dp)
+            )
+        }
         Text(
             text = if (isWin) "승리!" else "패배",
             fontSize = 42.sp,
             fontWeight = FontWeight.Black,
             color = if (isWin) Color(0xFF237538) else Color(0xFFB3261E)
         )
+        Text("결과 일러스트", style = MaterialTheme.typography.labelSmall)
         Text(result.message, style = MaterialTheme.typography.titleMedium, textAlign = TextAlign.Center)
         Text(
             text = when (result) {
@@ -49,7 +64,7 @@ fun ResultScreen(
             },
             textAlign = TextAlign.Center
         )
-        Button(onClick = onRestart, modifier = Modifier.fillMaxWidth()) { Text("다시 시작") }
-        OutlinedButton(onClick = onBackToMain, modifier = Modifier.fillMaxWidth()) { Text("메인 화면으로") }
+        Button(onClick = onRestart, modifier = Modifier.widthIn(max = 420.dp).fillMaxWidth().heightIn(min = 52.dp)) { Text("다시 시작") }
+        OutlinedButton(onClick = onBackToMain, modifier = Modifier.widthIn(max = 420.dp).fillMaxWidth().heightIn(min = 52.dp)) { Text("메인 화면으로") }
     }
 }
