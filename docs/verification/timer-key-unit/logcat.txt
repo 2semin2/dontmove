@@ -1,0 +1,25 @@
+
+12-17 12:46:50.787  4300  4300 D DontMove_Countdown: START
+12-17 12:46:50.787  4300  4300 D DontMove_Countdown: TICK countdown=3
+12-17 12:46:51.848  4300  4300 D DontMove_Countdown: TICK countdown=2
+12-17 12:46:52.955  4300  4300 D DontMove_Countdown: TICK countdown=1
+12-17 12:46:54.068  4300  4300 D DontMove_Countdown: END
+12-17 12:46:54.093  4300  4300 D DontMove_Seeker: START
+12-17 12:46:54.096  4300  4300 D DontMove_Seeker: WAIT looking=false durationMs=2321
+12-17 12:46:56.631  4300  4300 D DontMove_Seeker: TURN looking=true
+12-17 12:46:56.631  4300  4300 D DontMove_Seeker: WAIT looking=true durationMs=1210
+12-17 12:46:57.957  4300  4300 D DontMove_Seeker: TURN looking=false
+12-17 12:46:57.957  4300  4300 D DontMove_Seeker: WAIT looking=false durationMs=2795
+12-17 12:46:58.915  4300  4300 D DontMove_Lifecycle: PAUSE reason=BUTTON position=0.0 remaining=26
+12-17 12:46:58.976  4300  4300 D DontMove_Seeker: CANCELLED
+12-17 12:46:58.976  4300  4300 D DontMove_Seeker: END
+12-17 12:47:01.116  4300  4300 D DontMove_Lifecycle: RESUME pausedMs=2201 position=0.0 remaining=26
+12-17 12:47:01.166  4300  4300 D DontMove_Seeker: START
+12-17 12:47:01.166  4300  4300 D DontMove_Seeker: WAIT looking=false durationMs=1788
+12-17 12:47:03.105  4300  4300 D DontMove_Seeker: TURN looking=true
+12-17 12:47:03.105  4300  4300 D DontMove_Seeker: WAIT looking=true durationMs=1792
+12-17 12:47:03.395  4300  4300 D DontMove_Lifecycle: SCREEN_DISPOSED
+12-17 12:47:03.405  4300  4300 D DontMove_Seeker: CANCELLED
+12-17 12:47:03.405  4300  4300 D DontMove_Seeker: END
+12-17 12:47:04.097  4300  4337 D DontMove_Verification: PASS timer observation, pause freeze, resume, screen exit
+

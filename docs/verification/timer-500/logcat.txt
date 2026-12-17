@@ -1,0 +1,44 @@
+
+12-17 12:46:30.601  4197  4197 D DontMove_Countdown: START
+12-17 12:46:30.602  4197  4197 D DontMove_Countdown: TICK countdown=3
+12-17 12:46:31.688  4197  4197 D DontMove_Countdown: TICK countdown=2
+12-17 12:46:32.810  4197  4197 D DontMove_Countdown: TICK countdown=1
+12-17 12:46:33.900  4197  4197 D DontMove_Countdown: END
+12-17 12:46:33.924  4197  4197 D DontMove_Timer: START
+12-17 12:46:33.924  4197  4197 D DontMove_Timer: TICK remaining=30
+12-17 12:46:33.925  4197  4197 D DontMove_Seeker: START
+12-17 12:46:33.928  4197  4197 D DontMove_Seeker: WAIT looking=false durationMs=2845
+12-17 12:46:34.506  4197  4197 D DontMove_Timer: TICK remaining=30
+12-17 12:46:35.066  4197  4197 D DontMove_Timer: TICK remaining=29
+12-17 12:46:35.621  4197  4197 D DontMove_Timer: TICK remaining=29
+12-17 12:46:36.182  4197  4197 D DontMove_Timer: TICK remaining=28
+12-17 12:46:36.730  4197  4197 D DontMove_Timer: TICK remaining=28
+12-17 12:46:37.106  4197  4197 D DontMove_Seeker: TURN looking=true
+12-17 12:46:37.106  4197  4197 D DontMove_Seeker: WAIT looking=true durationMs=1041
+12-17 12:46:37.287  4197  4197 D DontMove_Timer: TICK remaining=27
+12-17 12:46:37.834  4197  4197 D DontMove_Timer: TICK remaining=27
+12-17 12:46:38.262  4197  4197 D DontMove_Seeker: TURN looking=false
+12-17 12:46:38.262  4197  4197 D DontMove_Seeker: WAIT looking=false durationMs=2108
+12-17 12:46:38.397  4197  4197 D DontMove_Timer: TICK remaining=26
+12-17 12:46:38.767  4197  4197 D DontMove_Lifecycle: PAUSE reason=BUTTON position=0.0 remaining=26
+12-17 12:46:38.832  4197  4197 D DontMove_Seeker: CANCELLED
+12-17 12:46:38.832  4197  4197 D DontMove_Seeker: END
+12-17 12:46:38.832  4197  4197 D DontMove_Timer: CANCELLED
+12-17 12:46:38.833  4197  4197 D DontMove_Timer: END
+12-17 12:46:41.182  4197  4197 D DontMove_Lifecycle: RESUME pausedMs=2415 position=0.0 remaining=26
+12-17 12:46:41.228  4197  4197 D DontMove_Timer: START
+12-17 12:46:41.228  4197  4197 D DontMove_Timer: TICK remaining=26
+12-17 12:46:41.229  4197  4197 D DontMove_Seeker: START
+12-17 12:46:41.229  4197  4197 D DontMove_Seeker: WAIT looking=false durationMs=1556
+12-17 12:46:41.792  4197  4197 D DontMove_Timer: TICK remaining=25
+12-17 12:46:42.342  4197  4197 D DontMove_Timer: TICK remaining=24
+12-17 12:46:42.891  4197  4197 D DontMove_Timer: TICK remaining=24
+12-17 12:46:42.963  4197  4197 D DontMove_Seeker: TURN looking=true
+12-17 12:46:42.963  4197  4197 D DontMove_Seeker: WAIT looking=true durationMs=1085
+12-17 12:46:43.443  4197  4197 D DontMove_Lifecycle: SCREEN_DISPOSED
+12-17 12:46:43.453  4197  4197 D DontMove_Seeker: CANCELLED
+12-17 12:46:43.453  4197  4197 D DontMove_Seeker: END
+12-17 12:46:43.454  4197  4197 D DontMove_Timer: CANCELLED
+12-17 12:46:43.454  4197  4197 D DontMove_Timer: END
+12-17 12:46:44.162  4197  4238 D DontMove_Verification: PASS timer observation, pause freeze, resume, screen exit
+

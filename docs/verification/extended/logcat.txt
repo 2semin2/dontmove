@@ -1,0 +1,115 @@
+
+12-17 12:47:31.061  4456  4456 D DontMove_Countdown: START
+12-17 12:47:31.061  4456  4456 D DontMove_Countdown: TICK countdown=3
+12-17 12:47:32.118  4456  4456 D DontMove_Countdown: TICK countdown=2
+12-17 12:47:33.195  4456  4456 D DontMove_Countdown: TICK countdown=1
+12-17 12:47:34.308  4456  4456 D DontMove_Countdown: END
+12-17 12:47:34.335  4456  4456 D DontMove_Timer: START
+12-17 12:47:34.335  4456  4456 D DontMove_Timer: TICK remaining=30
+12-17 12:47:34.336  4456  4456 D DontMove_Seeker: START
+12-17 12:47:34.339  4456  4456 D DontMove_Seeker: WAIT looking=false durationMs=2835
+12-17 12:47:34.850  4456  4456 D DontMove_Lifecycle: PAUSE reason=BUTTON position=0.0 remaining=30
+12-17 12:47:34.923  4456  4456 D DontMove_Seeker: CANCELLED
+12-17 12:47:34.923  4456  4456 D DontMove_Seeker: END
+12-17 12:47:34.923  4456  4456 D DontMove_Timer: CANCELLED
+12-17 12:47:34.923  4456  4456 D DontMove_Timer: END
+12-17 12:47:35.483  4456  4456 D DontMove_Lifecycle: RESUME pausedMs=633 position=0.0 remaining=30
+12-17 12:47:35.538  4456  4456 D DontMove_Timer: START
+12-17 12:47:35.538  4456  4456 D DontMove_Timer: TICK remaining=30
+12-17 12:47:35.538  4456  4456 D DontMove_Seeker: START
+12-17 12:47:35.538  4456  4456 D DontMove_Seeker: WAIT looking=false durationMs=2268
+12-17 12:47:35.821  4456  4456 D DontMove_Lifecycle: PAUSE reason=BUTTON position=0.0 remaining=30
+12-17 12:47:35.855  4456  4456 D DontMove_Seeker: CANCELLED
+12-17 12:47:35.855  4456  4456 D DontMove_Seeker: END
+12-17 12:47:35.855  4456  4456 D DontMove_Timer: CANCELLED
+12-17 12:47:35.855  4456  4456 D DontMove_Timer: END
+12-17 12:47:36.417  4456  4456 D DontMove_Lifecycle: RESUME pausedMs=596 position=0.0 remaining=30
+12-17 12:47:36.460  4456  4456 D DontMove_Timer: START
+12-17 12:47:36.460  4456  4456 D DontMove_Timer: TICK remaining=30
+12-17 12:47:36.460  4456  4456 D DontMove_Seeker: START
+12-17 12:47:36.460  4456  4456 D DontMove_Seeker: WAIT looking=false durationMs=1942
+12-17 12:47:36.767  4456  4456 D DontMove_Lifecycle: PAUSE reason=BUTTON position=0.0 remaining=29
+12-17 12:47:36.822  4456  4456 D DontMove_Seeker: CANCELLED
+12-17 12:47:36.822  4456  4456 D DontMove_Seeker: END
+12-17 12:47:36.822  4456  4456 D DontMove_Timer: CANCELLED
+12-17 12:47:36.822  4456  4456 D DontMove_Timer: END
+12-17 12:47:37.385  4456  4456 D DontMove_Lifecycle: RESUME pausedMs=618 position=0.0 remaining=29
+12-17 12:47:37.430  4456  4456 D DontMove_Timer: START
+12-17 12:47:37.430  4456  4456 D DontMove_Timer: TICK remaining=29
+12-17 12:47:37.431  4456  4456 D DontMove_Seeker: START
+12-17 12:47:37.431  4456  4456 D DontMove_Seeker: WAIT looking=false durationMs=1589
+12-17 12:47:37.786  4456  4456 D DontMove_Lifecycle: SCREEN_DISPOSED
+12-17 12:47:37.796  4456  4456 D DontMove_Seeker: CANCELLED
+12-17 12:47:37.796  4456  4456 D DontMove_Seeker: END
+12-17 12:47:37.796  4456  4456 D DontMove_Timer: CANCELLED
+12-17 12:47:37.797  4456  4456 D DontMove_Timer: END
+12-17 12:47:38.062  4456  4470 D DontMove_Verification: PASS three pause-resume cycles and exit
+12-17 12:47:39.431  4456  4456 D DontMove_Countdown: START
+12-17 12:47:39.431  4456  4456 D DontMove_Countdown: TICK countdown=3
+12-17 12:47:40.484  4456  4456 D DontMove_Countdown: TICK countdown=2
+12-17 12:47:41.562  4456  4456 D DontMove_Countdown: TICK countdown=1
+12-17 12:47:42.662  4456  4456 D DontMove_Countdown: END
+12-17 12:47:42.687  4456  4456 D DontMove_Timer: START
+12-17 12:47:42.687  4456  4456 D DontMove_Timer: TICK remaining=30
+12-17 12:47:42.688  4456  4456 D DontMove_Seeker: START
+12-17 12:47:42.688  4456  4456 D DontMove_Seeker: WAIT looking=false durationMs=2512
+12-17 12:47:43.801  4456  4456 D DontMove_Timer: TICK remaining=29
+12-17 12:47:44.901  4456  4456 D DontMove_Timer: TICK remaining=28
+12-17 12:47:45.456  4456  4456 D DontMove_Seeker: TURN looking=true
+12-17 12:47:45.457  4456  4456 D DontMove_Seeker: WAIT looking=true durationMs=1304
+12-17 12:47:45.998  4456  4456 D DontMove_Timer: TICK remaining=27
+12-17 12:47:46.888  4456  4456 D DontMove_Seeker: TURN looking=false
+12-17 12:47:46.888  4456  4456 D DontMove_Seeker: WAIT looking=false durationMs=2271
+12-17 12:47:47.103  4456  4456 D DontMove_Timer: TICK remaining=26
+12-17 12:47:48.176  4456  4456 D DontMove_Timer: TICK remaining=25
+12-17 12:47:49.263  4456  4456 D DontMove_Timer: TICK remaining=24
+12-17 12:47:49.357  4456  4456 D DontMove_Seeker: TURN looking=true
+12-17 12:47:49.357  4456  4456 D DontMove_Seeker: WAIT looking=true durationMs=1958
+12-17 12:47:50.352  4456  4456 D DontMove_Timer: TICK remaining=23
+12-17 12:47:51.454  4456  4456 D DontMove_Timer: TICK remaining=22
+12-17 12:47:51.510  4456  4456 D DontMove_Seeker: TURN looking=false
+12-17 12:47:51.510  4456  4456 D DontMove_Seeker: WAIT looking=false durationMs=1946
+12-17 12:47:52.553  4456  4456 D DontMove_Timer: TICK remaining=21
+12-17 12:47:53.620  4456  4456 D DontMove_Seeker: TURN looking=true
+12-17 12:47:53.620  4456  4456 D DontMove_Seeker: WAIT looking=true durationMs=1966
+12-17 12:47:53.639  4456  4456 D DontMove_Timer: TICK remaining=20
+12-17 12:47:54.745  4456  4456 D DontMove_Timer: TICK remaining=18
+12-17 12:47:55.804  4456  4456 D DontMove_Seeker: TURN looking=false
+12-17 12:47:55.804  4456  4456 D DontMove_Seeker: WAIT looking=false durationMs=2694
+12-17 12:47:55.862  4456  4456 D DontMove_Timer: TICK remaining=17
+12-17 12:47:56.956  4456  4456 D DontMove_Timer: TICK remaining=16
+12-17 12:47:58.063  4456  4456 D DontMove_Timer: TICK remaining=15
+12-17 12:47:58.780  4456  4456 D DontMove_Seeker: TURN looking=true
+12-17 12:47:58.780  4456  4456 D DontMove_Seeker: WAIT looking=true durationMs=1895
+12-17 12:47:59.156  4456  4456 D DontMove_Timer: TICK remaining=14
+12-17 12:48:00.322  4456  4456 D DontMove_Timer: TICK remaining=13
+12-17 12:48:00.987  4456  4456 D DontMove_Seeker: TURN looking=false
+12-17 12:48:00.987  4456  4456 D DontMove_Seeker: WAIT looking=false durationMs=1900
+12-17 12:48:01.493  4456  4456 D DontMove_Timer: TICK remaining=12
+12-17 12:48:02.707  4456  4456 D DontMove_Timer: TICK remaining=10
+12-17 12:48:03.200  4456  4456 D DontMove_Seeker: TURN looking=true
+12-17 12:48:03.201  4456  4456 D DontMove_Seeker: WAIT looking=true durationMs=1514
+12-17 12:48:03.793  4456  4456 D DontMove_Timer: TICK remaining=9
+12-17 12:48:04.846  4456  4456 D DontMove_Seeker: TURN looking=false
+12-17 12:48:04.846  4456  4456 D DontMove_Seeker: WAIT looking=false durationMs=2416
+12-17 12:48:04.906  4456  4456 D DontMove_Timer: TICK remaining=8
+12-17 12:48:06.077  4456  4456 D DontMove_Timer: TICK remaining=7
+12-17 12:48:07.194  4456  4456 D DontMove_Timer: TICK remaining=6
+12-17 12:48:07.618  4456  4456 D DontMove_Seeker: TURN looking=true
+12-17 12:48:07.618  4456  4456 D DontMove_Seeker: WAIT looking=true durationMs=1005
+12-17 12:48:08.308  4456  4456 D DontMove_Timer: TICK remaining=5
+12-17 12:48:08.758  4456  4456 D DontMove_Seeker: TURN looking=false
+12-17 12:48:08.758  4456  4456 D DontMove_Seeker: WAIT looking=false durationMs=1927
+12-17 12:48:09.501  4456  4456 D DontMove_Timer: TICK remaining=4
+12-17 12:48:10.612  4456  4456 D DontMove_Timer: TICK remaining=3
+12-17 12:48:10.965  4456  4456 D DontMove_Seeker: TURN looking=true
+12-17 12:48:10.965  4456  4456 D DontMove_Seeker: WAIT looking=true durationMs=1790
+12-17 12:48:11.768  4456  4456 D DontMove_Timer: TICK remaining=1
+12-17 12:48:12.755  4456  4456 D DontMove_Timer: TICK remaining=0
+12-17 12:48:12.755  4456  4456 D DontMove_Result: RESULT=TIMEOUT position=0.0 remaining=0
+12-17 12:48:12.755  4456  4456 D DontMove_Timer: END
+12-17 12:48:12.786  4456  4456 D DontMove_Lifecycle: SCREEN_DISPOSED
+12-17 12:48:12.795  4456  4456 D DontMove_Seeker: CANCELLED
+12-17 12:48:12.795  4456  4456 D DontMove_Seeker: END
+12-17 12:48:14.420  4456  4470 D DontMove_Verification: PASS 30-second timeout without movement
+

@@ -258,7 +258,7 @@ private fun GameSession(onBackToMain: () -> Unit, onGameFinished: (GameResult) -
         }
         Surface(
             modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)
-                .semantics {
+                .semantics(mergeDescendants = true) {
                     role = Role.Button
                     if (!isRunning) disabled()
                     onClick(label = "한 걸음 이동") {
