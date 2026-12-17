@@ -1,0 +1,473 @@
+
+12-17 13:19:08.002  4227  4227 D DontMove_Countdown: START
+12-17 13:19:08.002  4227  4227 D DontMove_Countdown: TICK countdown=3
+12-17 13:19:09.828  4227  4227 D DontMove_Countdown: TICK countdown=2
+12-17 13:19:11.773  4227  4227 D DontMove_Countdown: TICK countdown=1
+12-17 13:19:13.646  4227  4227 D DontMove_Countdown: END
+12-17 13:19:13.656  4227  4227 D DontMove_Timer: START
+12-17 13:19:13.656  4227  4227 D DontMove_Timer: TICK remaining=30
+12-17 13:19:13.656  4227  4227 D DontMove_Seeker: START
+12-17 13:19:13.659  4227  4227 D DontMove_Seeker: CHANT text=무
+12-17 13:19:13.659  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=294
+12-17 13:19:14.098  4227  4227 D DontMove_Seeker: CHANT text=무궁
+12-17 13:19:14.098  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=294
+12-17 13:19:14.470  4227  4227 D DontMove_Seeker: CHANT text=무궁화
+12-17 13:19:14.470  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=294
+12-17 13:19:14.837  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃
+12-17 13:19:14.837  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=294
+12-17 13:19:14.970  4227  4227 D DontMove_Timer: TICK remaining=29
+12-17 13:19:15.155  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 
+12-17 13:19:15.155  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=294
+12-17 13:19:15.570  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피
+12-17 13:19:15.570  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=294
+12-17 13:19:16.067  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었
+12-17 13:19:16.067  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=294
+12-17 13:19:16.362  4227  4227 D DontMove_Timer: TICK remaining=28
+12-17 13:19:16.388  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습
+12-17 13:19:16.388  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=294
+12-17 13:19:16.781  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니
+12-17 13:19:16.781  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=294
+12-17 13:19:17.154  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니다
+12-17 13:19:17.154  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=400
+12-17 13:19:17.619  4227  4227 D DontMove_Timer: TICK remaining=27
+12-17 13:19:17.728  4227  4227 D DontMove_Seeker: TURN looking=true
+12-17 13:19:17.728  4227  4227 D DontMove_Seeker: WAIT looking=true durationMs=1170
+12-17 13:19:17.882  4227  4227 D DontMove_Result: RESULT=CAUGHT position=0.0 remaining=27
+12-17 13:19:17.895  4227  4227 D DontMove_Lifecycle: SCREEN_DISPOSED
+12-17 13:19:17.906  4227  4227 D DontMove_Seeker: CANCELLED
+12-17 13:19:17.906  4227  4227 D DontMove_Seeker: END
+12-17 13:19:17.906  4227  4227 D DontMove_Timer: CANCELLED
+12-17 13:19:17.906  4227  4227 D DontMove_Timer: END
+12-17 13:19:18.264  4227  4227 D DontMove_Countdown: START
+12-17 13:19:18.264  4227  4227 D DontMove_Countdown: TICK countdown=3
+12-17 13:19:19.837  4227  4227 D DontMove_Countdown: TICK countdown=2
+12-17 13:19:21.787  4227  4227 D DontMove_Countdown: TICK countdown=1
+12-17 13:19:23.421  4227  4227 D DontMove_Countdown: END
+12-17 13:19:23.487  4227  4227 D DontMove_Timer: START
+12-17 13:19:23.487  4227  4227 D DontMove_Timer: TICK remaining=30
+12-17 13:19:23.487  4227  4227 D DontMove_Seeker: START
+12-17 13:19:23.487  4227  4227 D DontMove_Seeker: CHANT text=무
+12-17 13:19:23.488  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=287
+12-17 13:19:24.723  4227  4227 D DontMove_Result: RESULT=WIN position=1.0 remaining=30
+12-17 13:19:24.735  4227  4227 D DontMove_Lifecycle: SCREEN_DISPOSED
+12-17 13:19:24.747  4227  4227 D DontMove_Seeker: CANCELLED
+12-17 13:19:24.747  4227  4227 D DontMove_Seeker: END
+12-17 13:19:24.747  4227  4227 D DontMove_Timer: CANCELLED
+12-17 13:19:24.747  4227  4227 D DontMove_Timer: END
+12-17 13:19:25.266  4227  4240 D DontMove_Verification: PASS caught result, restart, accessibility-step win, main return
+12-17 13:19:26.841  4227  4227 D DontMove_Countdown: START
+12-17 13:19:26.842  4227  4227 D DontMove_Countdown: TICK countdown=3
+12-17 13:19:28.785  4227  4227 D DontMove_Countdown: TICK countdown=2
+12-17 13:19:30.742  4227  4227 D DontMove_Countdown: TICK countdown=1
+12-17 13:19:32.592  4227  4227 D DontMove_Countdown: END
+12-17 13:19:32.660  4227  4227 D DontMove_Timer: START
+12-17 13:19:32.660  4227  4227 D DontMove_Timer: TICK remaining=30
+12-17 13:19:32.661  4227  4227 D DontMove_Seeker: START
+12-17 13:19:32.661  4227  4227 D DontMove_Seeker: CHANT text=무
+12-17 13:19:32.661  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=348
+12-17 13:19:32.804  4227  4227 D DontMove_Movement: START
+12-17 13:19:33.095  4227  4227 D DontMove_Movement: END
+12-17 13:19:33.121  4227  4227 D DontMove_Seeker: CHANT text=무궁
+12-17 13:19:33.121  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=348
+12-17 13:19:33.486  4227  4227 D DontMove_Lifecycle: PAUSE reason=APP_BACKGROUND position=0.02856 remaining=30
+12-17 13:19:34.229  4227  4227 D DontMove_Seeker: CANCELLED
+12-17 13:19:34.230  4227  4227 D DontMove_Seeker: END
+12-17 13:19:34.230  4227  4227 D DontMove_Timer: CANCELLED
+12-17 13:19:34.230  4227  4227 D DontMove_Timer: END
+12-17 13:19:37.821  4227  4240 D DontMove_Verification: PASS real touch release and lifecycle background pause
+12-17 13:19:38.153  4227  4227 D DontMove_Lifecycle: SCREEN_DISPOSED
+12-17 13:19:39.088  4227  4227 D DontMove_Countdown: START
+12-17 13:19:39.088  4227  4227 D DontMove_Countdown: TICK countdown=3
+12-17 13:19:41.005  4227  4227 D DontMove_Countdown: TICK countdown=2
+12-17 13:19:42.992  4227  4227 D DontMove_Countdown: TICK countdown=1
+12-17 13:19:44.922  4227  4227 D DontMove_Countdown: END
+12-17 13:19:44.960  4227  4227 D DontMove_Timer: START
+12-17 13:19:44.960  4227  4227 D DontMove_Timer: TICK remaining=30
+12-17 13:19:44.961  4227  4227 D DontMove_Seeker: START
+12-17 13:19:44.961  4227  4227 D DontMove_Seeker: CHANT text=무
+12-17 13:19:44.961  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=289
+12-17 13:19:45.049  4227  4227 D DontMove_Lifecycle: PAUSE reason=BUTTON position=0.0 remaining=30
+12-17 13:19:45.084  4227  4227 D DontMove_Seeker: CANCELLED
+12-17 13:19:45.084  4227  4227 D DontMove_Seeker: END
+12-17 13:19:45.084  4227  4227 D DontMove_Timer: CANCELLED
+12-17 13:19:45.084  4227  4227 D DontMove_Timer: END
+12-17 13:19:45.746  4227  4227 D DontMove_Lifecycle: RESUME pausedMs=697 position=0.0 remaining=30
+12-17 13:19:45.802  4227  4227 D DontMove_Timer: START
+12-17 13:19:45.802  4227  4227 D DontMove_Timer: TICK remaining=30
+12-17 13:19:45.802  4227  4227 D DontMove_Seeker: START
+12-17 13:19:45.802  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=145
+12-17 13:19:45.889  4227  4227 D DontMove_Seeker: CHANT text=무궁
+12-17 13:19:45.889  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=290
+12-17 13:19:46.092  4227  4227 D DontMove_Lifecycle: PAUSE reason=BUTTON position=0.0 remaining=30
+12-17 13:19:46.129  4227  4227 D DontMove_Seeker: CANCELLED
+12-17 13:19:46.129  4227  4227 D DontMove_Seeker: END
+12-17 13:19:46.130  4227  4227 D DontMove_Timer: CANCELLED
+12-17 13:19:46.130  4227  4227 D DontMove_Timer: END
+12-17 13:19:46.774  4227  4227 D DontMove_Lifecycle: RESUME pausedMs=683 position=0.0 remaining=30
+12-17 13:19:46.836  4227  4227 D DontMove_Timer: START
+12-17 13:19:46.837  4227  4227 D DontMove_Timer: TICK remaining=30
+12-17 13:19:46.837  4227  4227 D DontMove_Seeker: START
+12-17 13:19:46.837  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=25
+12-17 13:19:46.860  4227  4227 D DontMove_Seeker: CHANT text=무궁화
+12-17 13:19:46.860  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=290
+12-17 13:19:47.021  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃
+12-17 13:19:47.021  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=290
+12-17 13:19:47.123  4227  4227 D DontMove_Lifecycle: PAUSE reason=BUTTON position=0.0 remaining=30
+12-17 13:19:47.172  4227  4227 D DontMove_Seeker: CANCELLED
+12-17 13:19:47.172  4227  4227 D DontMove_Seeker: END
+12-17 13:19:47.172  4227  4227 D DontMove_Timer: CANCELLED
+12-17 13:19:47.172  4227  4227 D DontMove_Timer: END
+12-17 13:19:47.806  4227  4227 D DontMove_Lifecycle: RESUME pausedMs=684 position=0.0 remaining=30
+12-17 13:19:47.844  4227  4227 D DontMove_Timer: START
+12-17 13:19:47.844  4227  4227 D DontMove_Timer: TICK remaining=30
+12-17 13:19:47.844  4227  4227 D DontMove_Seeker: START
+12-17 13:19:47.844  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=151
+12-17 13:19:47.927  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 
+12-17 13:19:47.927  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=290
+12-17 13:19:48.176  4227  4227 D DontMove_Lifecycle: SCREEN_DISPOSED
+12-17 13:19:48.184  4227  4227 D DontMove_Seeker: CANCELLED
+12-17 13:19:48.184  4227  4227 D DontMove_Seeker: END
+12-17 13:19:48.184  4227  4227 D DontMove_Timer: CANCELLED
+12-17 13:19:48.184  4227  4227 D DontMove_Timer: END
+12-17 13:19:48.486  4227  4240 D DontMove_Verification: PASS three pause-resume cycles and exit
+12-17 13:19:49.784  4227  4227 D DontMove_Countdown: START
+12-17 13:19:49.784  4227  4227 D DontMove_Countdown: TICK countdown=3
+12-17 13:19:51.559  4227  4227 D DontMove_Countdown: TICK countdown=2
+12-17 13:19:53.521  4227  4227 D DontMove_Countdown: TICK countdown=1
+12-17 13:19:55.543  4227  4227 D DontMove_Countdown: END
+12-17 13:19:55.549  4227  4227 D DontMove_Timer: START
+12-17 13:19:55.549  4227  4227 D DontMove_Timer: TICK remaining=30
+12-17 13:19:55.549  4227  4227 D DontMove_Seeker: START
+12-17 13:19:55.549  4227  4227 D DontMove_Seeker: CHANT text=무
+12-17 13:19:55.549  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=351
+12-17 13:19:55.666  4227  4227 D DontMove_Lifecycle: PAUSE reason=APP_BACKGROUND position=0.0 remaining=30
+12-17 13:19:56.051  4227  4227 D DontMove_Seeker: CANCELLED
+12-17 13:19:56.051  4227  4227 D DontMove_Seeker: END
+12-17 13:19:56.052  4227  4227 D DontMove_Timer: CANCELLED
+12-17 13:19:56.052  4227  4227 D DontMove_Timer: END
+12-17 13:19:56.052  4227  4227 D DontMove_Lifecycle: SCREEN_DISPOSED
+12-17 13:19:56.841  4227  4227 D DontMove_Countdown: START
+12-17 13:19:56.841  4227  4227 D DontMove_Countdown: TICK countdown=3
+12-17 13:19:58.779  4227  4227 D DontMove_Countdown: TICK countdown=2
+12-17 13:20:00.747  4227  4227 D DontMove_Countdown: TICK countdown=1
+12-17 13:20:02.685  4227  4227 D DontMove_Countdown: END
+12-17 13:20:02.735  4227  4227 D DontMove_Timer: START
+12-17 13:20:02.735  4227  4227 D DontMove_Timer: TICK remaining=30
+12-17 13:20:02.735  4227  4227 D DontMove_Seeker: START
+12-17 13:20:02.735  4227  4227 D DontMove_Seeker: CHANT text=무
+12-17 13:20:02.735  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=282
+12-17 13:20:03.011  4227  4227 D DontMove_Seeker: CHANT text=무궁
+12-17 13:20:03.011  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=282
+12-17 13:20:03.274  4227  4227 D DontMove_Seeker: CHANT text=무궁화
+12-17 13:20:03.274  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=282
+12-17 13:20:03.506  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃
+12-17 13:20:03.506  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=282
+12-17 13:20:03.630  4227  4227 D DontMove_Timer: TICK remaining=30
+12-17 13:20:03.755  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 
+12-17 13:20:03.755  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=282
+12-17 13:20:04.004  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피
+12-17 13:20:04.005  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=282
+12-17 13:20:04.253  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었
+12-17 13:20:04.254  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=282
+12-17 13:20:04.534  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습
+12-17 13:20:04.534  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=282
+12-17 13:20:04.566  4227  4227 D DontMove_Timer: TICK remaining=29
+12-17 13:20:04.801  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니
+12-17 13:20:04.801  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=282
+12-17 13:20:05.050  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니다
+12-17 13:20:05.050  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=400
+12-17 13:20:05.407  4227  4227 D DontMove_Seeker: TURN looking=true
+12-17 13:20:05.407  4227  4227 D DontMove_Seeker: WAIT looking=true durationMs=1029
+12-17 13:20:05.460  4227  4227 D DontMove_Timer: TICK remaining=28
+12-17 13:20:06.311  4227  4227 D DontMove_Seeker: TURN looking=false
+12-17 13:20:06.312  4227  4227 D DontMove_Seeker: CHANT text=무
+12-17 13:20:06.312  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=259
+12-17 13:20:06.343  4227  4227 D DontMove_Timer: TICK remaining=27
+12-17 13:20:06.531  4227  4227 D DontMove_Seeker: CHANT text=무궁
+12-17 13:20:06.531  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=260
+12-17 13:20:06.760  4227  4227 D DontMove_Seeker: CHANT text=무궁화
+12-17 13:20:06.760  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=260
+12-17 13:20:06.965  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃
+12-17 13:20:06.965  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=260
+12-17 13:20:07.187  4227  4227 D DontMove_Timer: TICK remaining=26
+12-17 13:20:07.216  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 
+12-17 13:20:07.216  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=260
+12-17 13:20:07.435  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피
+12-17 13:20:07.435  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=260
+12-17 13:20:07.665  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었
+12-17 13:20:07.665  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=260
+12-17 13:20:07.902  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습
+12-17 13:20:07.902  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=260
+12-17 13:20:08.106  4227  4227 D DontMove_Timer: TICK remaining=25
+12-17 13:20:08.138  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니
+12-17 13:20:08.138  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=260
+12-17 13:20:08.346  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니다
+12-17 13:20:08.346  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=400
+12-17 13:20:08.645  4227  4227 D DontMove_Seeker: TURN looking=true
+12-17 13:20:08.645  4227  4227 D DontMove_Seeker: WAIT looking=true durationMs=1597
+12-17 13:20:08.909  4227  4227 D DontMove_Timer: TICK remaining=24
+12-17 13:20:09.780  4227  4227 D DontMove_Timer: TICK remaining=23
+12-17 13:20:10.046  4227  4227 D DontMove_Seeker: TURN looking=false
+12-17 13:20:10.046  4227  4227 D DontMove_Seeker: CHANT text=무
+12-17 13:20:10.046  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=337
+12-17 13:20:10.342  4227  4227 D DontMove_Seeker: CHANT text=무궁
+12-17 13:20:10.343  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=337
+12-17 13:20:10.639  4227  4227 D DontMove_Seeker: CHANT text=무궁화
+12-17 13:20:10.639  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=337
+12-17 13:20:10.672  4227  4227 D DontMove_Timer: TICK remaining=23
+12-17 13:20:10.950  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃
+12-17 13:20:10.951  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=337
+12-17 13:20:11.247  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 
+12-17 13:20:11.248  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=337
+12-17 13:20:11.574  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피
+12-17 13:20:11.574  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=337
+12-17 13:20:11.575  4227  4227 D DontMove_Timer: TICK remaining=22
+12-17 13:20:11.853  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었
+12-17 13:20:11.853  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=337
+12-17 13:20:12.150  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습
+12-17 13:20:12.150  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=337
+12-17 13:20:12.446  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니
+12-17 13:20:12.446  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=337
+12-17 13:20:12.447  4227  4227 D DontMove_Timer: TICK remaining=21
+12-17 13:20:12.771  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니다
+12-17 13:20:12.771  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=400
+12-17 13:20:13.145  4227  4227 D DontMove_Seeker: TURN looking=true
+12-17 13:20:13.145  4227  4227 D DontMove_Seeker: WAIT looking=true durationMs=1136
+12-17 13:20:13.377  4227  4227 D DontMove_Timer: TICK remaining=20
+12-17 13:20:14.185  4227  4227 D DontMove_Seeker: TURN looking=false
+12-17 13:20:14.185  4227  4227 D DontMove_Seeker: CHANT text=무
+12-17 13:20:14.186  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=283
+12-17 13:20:14.310  4227  4227 D DontMove_Timer: TICK remaining=19
+12-17 13:20:14.451  4227  4227 D DontMove_Seeker: CHANT text=무궁
+12-17 13:20:14.451  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=283
+12-17 13:20:14.716  4227  4227 D DontMove_Seeker: CHANT text=무궁화
+12-17 13:20:14.716  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=282
+12-17 13:20:14.918  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃
+12-17 13:20:14.918  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=283
+12-17 13:20:15.180  4227  4227 D DontMove_Timer: TICK remaining=18
+12-17 13:20:15.181  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 
+12-17 13:20:15.181  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=283
+12-17 13:20:15.445  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피
+12-17 13:20:15.445  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=283
+12-17 13:20:15.694  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었
+12-17 13:20:15.694  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=283
+12-17 13:20:15.955  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습
+12-17 13:20:15.955  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=283
+12-17 13:20:16.096  4227  4227 D DontMove_Timer: TICK remaining=17
+12-17 13:20:16.216  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니
+12-17 13:20:16.216  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=283
+12-17 13:20:16.437  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니다
+12-17 13:20:16.437  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=400
+12-17 13:20:16.777  4227  4227 D DontMove_Seeker: TURN looking=true
+12-17 13:20:16.777  4227  4227 D DontMove_Seeker: WAIT looking=true durationMs=1423
+12-17 13:20:16.920  4227  4227 D DontMove_Timer: TICK remaining=16
+12-17 13:20:17.871  4227  4227 D DontMove_Timer: TICK remaining=15
+12-17 13:20:18.084  4227  4227 D DontMove_Seeker: TURN looking=false
+12-17 13:20:18.085  4227  4227 D DontMove_Seeker: CHANT text=무
+12-17 13:20:18.085  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=345
+12-17 13:20:18.385  4227  4227 D DontMove_Seeker: CHANT text=무궁
+12-17 13:20:18.385  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=345
+12-17 13:20:18.665  4227  4227 D DontMove_Seeker: CHANT text=무궁화
+12-17 13:20:18.665  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=345
+12-17 13:20:18.715  4227  4227 D DontMove_Timer: TICK remaining=14
+12-17 13:20:18.974  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃
+12-17 13:20:18.974  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=345
+12-17 13:20:19.254  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 
+12-17 13:20:19.255  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=345
+12-17 13:20:19.551  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피
+12-17 13:20:19.551  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=345
+12-17 13:20:19.587  4227  4227 D DontMove_Timer: TICK remaining=14
+12-17 13:20:19.876  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었
+12-17 13:20:19.876  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=345
+12-17 13:20:20.201  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습
+12-17 13:20:20.202  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=345
+12-17 13:20:20.542  4227  4227 D DontMove_Timer: TICK remaining=13
+12-17 13:20:20.543  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니
+12-17 13:20:20.543  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=345
+12-17 13:20:20.822  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니다
+12-17 13:20:20.822  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=400
+12-17 13:20:21.211  4227  4227 D DontMove_Seeker: TURN looking=true
+12-17 13:20:21.211  4227  4227 D DontMove_Seeker: WAIT looking=true durationMs=1680
+12-17 13:20:21.411  4227  4227 D DontMove_Timer: TICK remaining=12
+12-17 13:20:22.349  4227  4227 D DontMove_Timer: TICK remaining=11
+12-17 13:20:22.740  4227  4227 D DontMove_Seeker: TURN looking=false
+12-17 13:20:22.740  4227  4227 D DontMove_Seeker: CHANT text=무
+12-17 13:20:22.740  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=297
+12-17 13:20:23.002  4227  4227 D DontMove_Seeker: CHANT text=무궁
+12-17 13:20:23.003  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=297
+12-17 13:20:23.201  4227  4227 D DontMove_Timer: TICK remaining=10
+12-17 13:20:23.235  4227  4227 D DontMove_Seeker: CHANT text=무궁화
+12-17 13:20:23.235  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=297
+12-17 13:20:23.498  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃
+12-17 13:20:23.499  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=297
+12-17 13:20:23.748  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 
+12-17 13:20:23.748  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=296
+12-17 13:20:24.010  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피
+12-17 13:20:24.010  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=297
+12-17 13:20:24.085  4227  4227 D DontMove_Timer: TICK remaining=9
+12-17 13:20:24.272  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었
+12-17 13:20:24.272  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=297
+12-17 13:20:24.506  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습
+12-17 13:20:24.506  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=297
+12-17 13:20:24.769  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니
+12-17 13:20:24.769  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=297
+12-17 13:20:24.933  4227  4227 D DontMove_Timer: TICK remaining=8
+12-17 13:20:25.002  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니다
+12-17 13:20:25.002  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=400
+12-17 13:20:25.358  4227  4227 D DontMove_Seeker: TURN looking=true
+12-17 13:20:25.358  4227  4227 D DontMove_Seeker: WAIT looking=true durationMs=1809
+12-17 13:20:25.837  4227  4227 D DontMove_Timer: TICK remaining=7
+12-17 13:20:26.737  4227  4227 D DontMove_Timer: TICK remaining=6
+12-17 13:20:26.984  4227  4227 D DontMove_Seeker: TURN looking=false
+12-17 13:20:26.985  4227  4227 D DontMove_Seeker: CHANT text=무
+12-17 13:20:26.985  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=328
+12-17 13:20:27.311  4227  4227 D DontMove_Seeker: CHANT text=무궁
+12-17 13:20:27.311  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=328
+12-17 13:20:27.603  4227  4227 D DontMove_Seeker: CHANT text=무궁화
+12-17 13:20:27.603  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=328
+12-17 13:20:27.634  4227  4227 D DontMove_Timer: TICK remaining=6
+12-17 13:20:27.911  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃
+12-17 13:20:27.911  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=328
+12-17 13:20:28.215  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 
+12-17 13:20:28.215  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=328
+12-17 13:20:28.459  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피
+12-17 13:20:28.459  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=328
+12-17 13:20:28.499  4227  4227 D DontMove_Timer: TICK remaining=5
+12-17 13:20:28.720  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었
+12-17 13:20:28.720  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=328
+12-17 13:20:29.031  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습
+12-17 13:20:29.032  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=328
+12-17 13:20:29.297  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니
+12-17 13:20:29.297  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=328
+12-17 13:20:29.387  4227  4227 D DontMove_Timer: TICK remaining=4
+12-17 13:20:29.593  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니다
+12-17 13:20:29.593  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=400
+12-17 13:20:29.936  4227  4227 D DontMove_Seeker: TURN looking=true
+12-17 13:20:29.936  4227  4227 D DontMove_Seeker: WAIT looking=true durationMs=1295
+12-17 13:20:30.233  4227  4227 D DontMove_Timer: TICK remaining=3
+12-17 13:20:31.120  4227  4227 D DontMove_Seeker: TURN looking=false
+12-17 13:20:31.121  4227  4227 D DontMove_Seeker: CHANT text=무
+12-17 13:20:31.121  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=352
+12-17 13:20:31.181  4227  4227 D DontMove_Timer: TICK remaining=2
+12-17 13:20:31.418  4227  4227 D DontMove_Seeker: CHANT text=무궁
+12-17 13:20:31.419  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=352
+12-17 13:20:31.714  4227  4227 D DontMove_Seeker: CHANT text=무궁화
+12-17 13:20:31.715  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=352
+12-17 13:20:32.038  4227  4227 D DontMove_Timer: TICK remaining=1
+12-17 13:20:32.039  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃
+12-17 13:20:32.039  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=352
+12-17 13:20:32.393  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 
+12-17 13:20:32.394  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=352
+12-17 13:20:32.642  4227  4227 D DontMove_Timer: TICK remaining=1
+12-17 13:20:32.673  4227  4227 D DontMove_Timer: TICK remaining=1
+12-17 13:20:32.673  4227  4227 D DontMove_Timer: TICK remaining=1
+12-17 13:20:32.704  4227  4227 D DontMove_Result: RESULT=TIMEOUT position=0.0 remaining=0
+12-17 13:20:32.704  4227  4227 D DontMove_Seeker: END
+12-17 13:20:32.705  4227  4227 D DontMove_Timer: END
+12-17 13:20:32.714  4227  4227 D DontMove_Lifecycle: SCREEN_DISPOSED
+12-17 13:20:33.997  4227  4240 D DontMove_Verification: PASS 30-second timeout without movement
+12-17 13:20:35.461  4227  4227 D DontMove_Countdown: START
+12-17 13:20:35.461  4227  4227 D DontMove_Countdown: TICK countdown=3
+12-17 13:20:37.222  4227  4227 D DontMove_Countdown: TICK countdown=2
+12-17 13:20:39.105  4227  4227 D DontMove_Countdown: TICK countdown=1
+12-17 13:20:40.918  4227  4227 D DontMove_Countdown: END
+12-17 13:20:41.000  4227  4227 D DontMove_Timer: START
+12-17 13:20:41.000  4227  4227 D DontMove_Timer: TICK remaining=30
+12-17 13:20:41.000  4227  4227 D DontMove_Seeker: START
+12-17 13:20:41.000  4227  4227 D DontMove_Seeker: CHANT text=무
+12-17 13:20:41.000  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=301
+12-17 13:20:41.338  4227  4227 D DontMove_Seeker: CHANT text=무궁
+12-17 13:20:41.339  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=301
+12-17 13:20:41.603  4227  4227 D DontMove_Seeker: CHANT text=무궁화
+12-17 13:20:41.603  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=301
+12-17 13:20:41.897  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃
+12-17 13:20:41.897  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=301
+12-17 13:20:41.974  4227  4227 D DontMove_Timer: TICK remaining=29
+12-17 13:20:42.148  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 
+12-17 13:20:42.149  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=301
+12-17 13:20:42.442  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피
+12-17 13:20:42.442  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=301
+12-17 13:20:42.706  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었
+12-17 13:20:42.707  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=301
+12-17 13:20:42.847  4227  4227 D DontMove_Timer: TICK remaining=29
+12-17 13:20:42.941  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습
+12-17 13:20:42.942  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=301
+12-17 13:20:43.189  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니
+12-17 13:20:43.189  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=301
+12-17 13:20:43.470  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니다
+12-17 13:20:43.470  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=400
+12-17 13:20:43.716  4227  4227 D DontMove_Timer: TICK remaining=28
+12-17 13:20:43.792  4227  4227 D DontMove_Seeker: TURN looking=true
+12-17 13:20:43.792  4227  4227 D DontMove_Seeker: WAIT looking=true durationMs=1013
+12-17 13:20:44.601  4227  4227 D DontMove_Timer: TICK remaining=27
+12-17 13:20:44.693  4227  4227 D DontMove_Seeker: TURN looking=false
+12-17 13:20:44.693  4227  4227 D DontMove_Seeker: CHANT text=무
+12-17 13:20:44.693  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=324
+12-17 13:20:45.008  4227  4227 D DontMove_Seeker: CHANT text=무궁
+12-17 13:20:45.008  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=324
+12-17 13:20:45.283  4227  4227 D DontMove_Seeker: CHANT text=무궁화
+12-17 13:20:45.283  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=324
+12-17 13:20:45.461  4227  4227 D DontMove_Lifecycle: PAUSE reason=BUTTON position=0.0 remaining=26
+12-17 13:20:45.495  4227  4227 D DontMove_Seeker: CANCELLED
+12-17 13:20:45.495  4227  4227 D DontMove_Seeker: END
+12-17 13:20:45.495  4227  4227 D DontMove_Timer: CANCELLED
+12-17 13:20:45.495  4227  4227 D DontMove_Timer: END
+12-17 13:20:47.539  4227  4227 D DontMove_Lifecycle: RESUME pausedMs=2078 position=0.0 remaining=26
+12-17 13:20:47.577  4227  4227 D DontMove_Timer: START
+12-17 13:20:47.577  4227  4227 D DontMove_Timer: TICK remaining=26
+12-17 13:20:47.578  4227  4227 D DontMove_Seeker: START
+12-17 13:20:47.578  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=108
+12-17 13:20:47.662  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃
+12-17 13:20:47.662  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=324
+12-17 13:20:47.883  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 
+12-17 13:20:47.883  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=324
+12-17 13:20:48.147  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피
+12-17 13:20:48.148  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=324
+12-17 13:20:48.377  4227  4227 D DontMove_Timer: TICK remaining=25
+12-17 13:20:48.428  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었
+12-17 13:20:48.428  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=324
+12-17 13:20:48.677  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습
+12-17 13:20:48.677  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=324
+12-17 13:20:48.971  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니
+12-17 13:20:48.971  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=324
+12-17 13:20:49.204  4227  4227 D DontMove_Timer: TICK remaining=24
+12-17 13:20:49.251  4227  4227 D DontMove_Seeker: CHANT text=무궁화꽃이 피었습니다
+12-17 13:20:49.252  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=400
+12-17 13:20:49.623  4227  4227 D DontMove_Seeker: TURN looking=true
+12-17 13:20:49.623  4227  4227 D DontMove_Seeker: WAIT looking=true durationMs=1656
+12-17 13:20:49.805  4227  4227 D DontMove_Lifecycle: SCREEN_DISPOSED
+12-17 13:20:49.813  4227  4227 D DontMove_Seeker: CANCELLED
+12-17 13:20:49.813  4227  4227 D DontMove_Seeker: END
+12-17 13:20:49.813  4227  4227 D DontMove_Timer: CANCELLED
+12-17 13:20:49.813  4227  4227 D DontMove_Timer: END
+12-17 13:20:50.529  4227  4240 D DontMove_Verification: PASS timer observation, pause freeze, resume, screen exit
+12-17 13:20:51.705  4227  4227 D DontMove_Countdown: START
+12-17 13:20:51.705  4227  4227 D DontMove_Countdown: TICK countdown=3
+12-17 13:20:52.089  4227  4227 D DontMove_Lifecycle: PAUSE reason=BUTTON position=0.0 remaining=30
+12-17 13:20:52.133  4227  4227 D DontMove_Countdown: CANCELLED
+12-17 13:20:52.133  4227  4227 D DontMove_Countdown: END
+12-17 13:20:54.308  4227  4227 D DontMove_Lifecycle: RESUME pausedMs=2219 position=0.0 remaining=30
+12-17 13:20:54.360  4227  4227 D DontMove_Countdown: START
+12-17 13:20:54.360  4227  4227 D DontMove_Countdown: TICK countdown=3
+12-17 13:20:54.465  4227  4227 D DontMove_Lifecycle: PAUSE reason=BUTTON position=0.0 remaining=30
+12-17 13:20:54.499  4227  4227 D DontMove_Countdown: CANCELLED
+12-17 13:20:54.499  4227  4227 D DontMove_Countdown: END
+12-17 13:20:54.761  4227  4227 D DontMove_Lifecycle: SCREEN_DISPOSED
+12-17 13:20:54.777  4227  4227 D DontMove_Countdown: START
+12-17 13:20:54.777  4227  4227 D DontMove_Countdown: TICK countdown=3
+12-17 13:20:56.333  4227  4227 D DontMove_Countdown: TICK countdown=2
+12-17 13:20:58.140  4227  4227 D DontMove_Countdown: TICK countdown=1
+12-17 13:21:00.099  4227  4227 D DontMove_Countdown: END
+12-17 13:21:00.104  4227  4227 D DontMove_Timer: START
+12-17 13:21:00.104  4227  4227 D DontMove_Timer: TICK remaining=30
+12-17 13:21:00.104  4227  4227 D DontMove_Seeker: START
+12-17 13:21:00.104  4227  4227 D DontMove_Seeker: CHANT text=무
+12-17 13:21:00.104  4227  4227 D DontMove_Seeker: WAIT looking=false durationMs=354
+12-17 13:21:00.176  4227  4240 D DontMove_Verification: PASS countdown freeze and fresh restart
+12-17 13:21:00.185  4227  4227 D DontMove_Lifecycle: PAUSE reason=APP_BACKGROUND position=0.0 remaining=30
+12-17 13:21:00.889  4227  4227 D DontMove_Seeker: CANCELLED
+12-17 13:21:00.889  4227  4227 D DontMove_Seeker: END
+12-17 13:21:00.890  4227  4227 D DontMove_Timer: CANCELLED
+12-17 13:21:00.890  4227  4227 D DontMove_Timer: END
+12-17 13:21:00.890  4227  4227 D DontMove_Lifecycle: SCREEN_DISPOSED
+

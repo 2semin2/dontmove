@@ -30,6 +30,9 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
 import kotlin.random.Random
 
+// 띄어쓰기는 앞 음절에 붙여 빈 글자만 기다리는 구간이 생기지 않게 한다.
+private val seekerChant = listOf("무", "궁", "화", "꽃", "이 ", "피", "었", "습", "니", "다")
+
 @Composable
 fun GameScreen(onBackToMain: () -> Unit, onGameFinished: (GameResult) -> Unit, modifier: Modifier = Modifier) {
     var session by remember { mutableStateOf(0) }
@@ -53,6 +56,10 @@ private fun GameSession(onBackToMain: () -> Unit, onGameFinished: (GameResult) -
     var pauseStartedMillis by remember { mutableStateOf(0L) }
     var countdownDeadline by remember { mutableStateOf(SystemClock.elapsedRealtime() + 1000L) }
     var seekerDeadline by remember { mutableStateOf(0L) }
+    var chantLetterCount by remember { mutableStateOf(0) }
+    val speechText = if (countdown == 0 && !isSeekerLooking) {
+        seekerChant.take(chantLetterCount).joinToString("")
+    } else ""
     val isRunning = countdown == 0 && gameResult == null && !isPaused
 
     // 코루틴과 입력에서 호출하는 순간의 상태를 읽어 결과의 중복 확정을 막는다.
@@ -167,8 +174,17 @@ private fun GameSession(onBackToMain: () -> Unit, onGameFinished: (GameResult) -
         logGameCoroutine("DontMove_Seeker") {
             while (isPlaying()) {
                 if (seekerDeadline == 0L) {
-                    val duration = if (isSeekerLooking) Random.nextLong(1000L, 2001L)
-                        else Random.nextLong(1500L, 3001L)
+                    val duration = if (isSeekerLooking) {
+                        Random.nextLong(1000L, 2001L)
+                    } else {
+                        if (chantLetterCount == 0) {
+                            chantLetterCount = 1
+                            Log.d("DontMove_Seeker", "CHANT text=${seekerChant.take(chantLetterCount).joinToString("")}")
+                        }
+                        // 마지막 다도 먼저 보여 주고 0.4초 뒤에 돌아본다.
+                        // 매 음절마다 새로 뽑는다. 이미 정한 예정 시각은 일시정지 후에도 보존한다.
+                        if (chantLetterCount == seekerChant.size) 400L else Random.nextLong(100L, 501L)
+                    }
                     seekerDeadline = SystemClock.elapsedRealtime() + duration
                 }
                 val waitMillis = (seekerDeadline - SystemClock.elapsedRealtime()).coerceAtLeast(0L)
@@ -181,7 +197,13 @@ private fun GameSession(onBackToMain: () -> Unit, onGameFinished: (GameResult) -
                     break
                 }
                 seekerDeadline = 0L
+                if (!isSeekerLooking && chantLetterCount < seekerChant.size) {
+                    chantLetterCount += 1
+                    Log.d("DontMove_Seeker", "CHANT text=${seekerChant.take(chantLetterCount).joinToString("")}")
+                    continue
+                }
                 isSeekerLooking = !isSeekerLooking
+                chantLetterCount = 0
                 Log.d("DontMove_Seeker", "TURN looking=$isSeekerLooking")
                 // 버튼을 누른 채 술래가 돌아보는 경우도 다음 이동 갱신을 기다리지 않고 판정한다.
                 if (isSeekerLooking && isMoving) finishGame(GameResult.CAUGHT)
@@ -225,7 +247,7 @@ private fun GameSession(onBackToMain: () -> Unit, onGameFinished: (GameResult) -
 
     // 공간이 부족하거나 글자가 커지면 스크롤한다. 조작 버튼의 크기는 유지한다.
     BoxWithConstraints(modifier = modifier) {
-    val fieldHeight = (maxHeight - 300.dp).coerceIn(180.dp, 680.dp)
+    val fieldHeight = (maxHeight - 300.dp).coerceIn(300.dp, 680.dp)
     Column(
         modifier = Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 8.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -244,6 +266,7 @@ private fun GameSession(onBackToMain: () -> Unit, onGameFinished: (GameResult) -
         GameField(
             playerPosition = playerPosition,
             isSeekerLooking = isSeekerLooking,
+            speechText = speechText,
             modifier = Modifier.widthIn(max = 520.dp).fillMaxWidth().height(fieldHeight).border(3.dp, MaterialTheme.colorScheme.outline, MaterialTheme.shapes.medium).clip(MaterialTheme.shapes.medium)
         )
         LinearProgressIndicator(

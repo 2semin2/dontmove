@@ -16,17 +16,28 @@ class GameVerificationTest {
     // Compose의 프레임 시간과 실제 SystemClock을 함께 진행시킨다.
     private fun pump(milliseconds: Long) {
         val end = SystemClock.elapsedRealtime() + milliseconds
+        var previous = SystemClock.elapsedRealtime()
         while (SystemClock.elapsedRealtime() < end) {
-            rule.mainClock.advanceTimeBy(16)
+            val now = SystemClock.elapsedRealtime()
+            rule.mainClock.advanceTimeBy((now - previous).coerceAtLeast(1L))
+            previous = now
             SystemClock.sleep(16)
         }
         rule.waitForIdle()
     }
 
+    private fun awaitPlaying() {
+        val deadline = SystemClock.elapsedRealtime() + 12_000L
+        while (rule.onAllNodesWithText("길게 눌러 이동하기").fetchSemanticsNodes().isEmpty()) {
+            check(SystemClock.elapsedRealtime() < deadline) { "게임 시작 대기 시간 초과" }
+            pump(50)
+        }
+    }
+
     private fun start() {
         rule.mainClock.autoAdvance = false
         rule.onNodeWithText("게임 시작").performClick()
-        pump(3800)
+        awaitPlaying()
         rule.onNodeWithText("길게 눌러 이동하기").assertExists()
     }
 
@@ -79,7 +90,7 @@ class GameVerificationTest {
         rule.onNodeWithText("다시 시작").performClick()
         pump(150)
         rule.onNodeWithText("준비 · 3").assertExists()
-        pump(3800)
+        awaitPlaying()
         rule.onNodeWithText("길게 눌러 이동하기").assertExists()
         Log.d("DontMove_Verification", "PASS countdown freeze and fresh restart")
     }
@@ -99,7 +110,7 @@ class GameVerificationTest {
         rule.onNodeWithText("다시 시작").performClick()
         pump(150)
         rule.onNodeWithText("준비 · 3").assertExists()
-        pump(3800)
+        awaitPlaying()
         // 접근성 한 걸음 입력 34회로 결승선 판정과 결과 중복 방지를 검사한다.
         repeat(34) {
             rule.onNodeWithText("길게 눌러 이동하기").performSemanticsAction(SemanticsActions.OnClick)
@@ -151,5 +162,38 @@ class GameVerificationTest {
         rule.onNodeWithText("메인 화면으로").performClick()
         pump(300)
         Log.d("DontMove_Verification", "PASS three pause-resume cycles and exit")
+    }
+    @Test fun speechPauseAndTurnAfterLastSyllable() {
+        start()
+        val speechDeadline = SystemClock.elapsedRealtime() + 2000L
+        while (rule.onAllNodesWithTag("seekerSpeech", useUnmergedTree = true).fetchSemanticsNodes().isEmpty()) {
+            check(SystemClock.elapsedRealtime() < speechDeadline)
+            pump(16)
+        }
+        val before = rule.onNodeWithTag("seekerSpeech", useUnmergedTree = true).fetchSemanticsNode().config[androidx.compose.ui.semantics.SemanticsProperties.Text].single().text
+        check("무궁화꽃이 피었습니다".startsWith(before))
+        check(before.isNotEmpty() && before != "무궁화꽃이 피었습니다")
+        rule.onNodeWithText("일시정지").performClick()
+        pump(100)
+        val frozen = rule.onNodeWithTag("seekerSpeech", useUnmergedTree = true).fetchSemanticsNode().config[androidx.compose.ui.semantics.SemanticsProperties.Text].single().text
+        pump(1000)
+        rule.onNodeWithTag("seekerSpeech", useUnmergedTree = true).assertTextEquals(frozen)
+        screenshot("speech-paused")
+        rule.onNodeWithText("계속하기").performClick()
+        val limit = SystemClock.elapsedRealtime() + 6500
+        while (rule.onNodeWithTag("seekerSpeech", useUnmergedTree = true).fetchSemanticsNode().config[androidx.compose.ui.semantics.SemanticsProperties.Text].single().text != "무궁화꽃이 피었습니다") {
+            check(SystemClock.elapsedRealtime() < limit)
+            pump(40)
+        }
+        rule.onNode(hasText("이동 가능", substring = true)).assertExists()
+        screenshot("speech-complete-before-turn")
+        val turnLimit = SystemClock.elapsedRealtime() + 2500
+        while (rule.onAllNodes(hasText("이동 금지", substring = true)).fetchSemanticsNodes().isEmpty()) {
+            check(SystemClock.elapsedRealtime() < turnLimit)
+            pump(40)
+        }
+        rule.onNodeWithTag("seekerSpeech", useUnmergedTree = true).assertDoesNotExist()
+        screenshot("speech-turned")
+        Log.d("DontMove_Verification", "PASS cumulative speech, pause freeze, complete phrase before turn")
     }
 }

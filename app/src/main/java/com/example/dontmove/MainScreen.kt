@@ -53,7 +53,7 @@ fun MainScreen(onStartGame: () -> Unit, modifier: Modifier = Modifier) {
                 Text(
                     "1. 3초 카운트다운 후 게임이 시작됩니다.\n\n" +
                         "2. 술래가 나무를 바라보면 이동 버튼을 길게 눌러 전진하세요.\n\n" +
-                        "3. 술래가 돌아보면 손을 떼세요. 움직이면 패배합니다.\n\n" +
+                        "3. 말풍선은 한 글자씩 나옵니다. 마지막 다가 나오면 손을 떼세요. 잠시 뒤 술래가 돌아보며 움직이면 패배합니다.\n\n" +
                         "4. 30초 안에 결승선에 도착하면 승리합니다.\n\n" +
                         "5. 일시정지 후 계속할 수 있습니다.",
                     modifier = Modifier.heightIn(max = 360.dp).verticalScroll(rememberScrollState())

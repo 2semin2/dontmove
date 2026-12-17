@@ -59,7 +59,7 @@ fun ResultScreen(
         Text(
             text = when (result) {
                 GameResult.WIN -> "술래의 시선을 피해 무사히 도착했어요!"
-                GameResult.CAUGHT -> "술래가 돌아보기 전에 이동 버튼에서 손을 떼세요."
+                GameResult.CAUGHT -> "말풍선의 마지막 다가 나오면 이동 버튼에서 손을 떼세요."
                 GameResult.TIMEOUT -> "술래가 나무를 볼 때 전진해 30초 안에 도착하세요."
             },
             textAlign = TextAlign.Center
