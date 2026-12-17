@@ -1,0 +1,94 @@
+package com.example.dontmove
+
+import androidx.compose.foundation.Canvas
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import kotlin.math.min
+
+// 이 컴포저블은 전달받은 위치를 그리기만 하고 게임 상태를 직접 변경하지 않는다.
+@Composable
+fun GameField(playerPosition: Float, modifier: Modifier = Modifier) {
+    Canvas(modifier.semantics {
+        contentDescription = "운동장. 위쪽 나무와 술래 아래 결승선, 아래쪽 출발선. 이동 진행률 ${(playerPosition * 100).toInt()}퍼센트"
+    }) {
+        val w = size.width
+        val h = size.height
+        val unit = min(w / 96f, h / 112f)
+        val centerX = w / 2f
+        val finishY = h * 0.32f
+        val startY = h * 0.89f
+        drawRect(Color(0xFFE4C992))
+        // 잔디 테두리와 운동장의 작은 모래 알갱이도 사각형으로 그린다.
+        drawRect(Color(0xFF6D9254), size = Size(w * 0.06f, h))
+        drawRect(Color(0xFF6D9254), topLeft = Offset(w * 0.94f, 0f), size = Size(w * 0.06f, h))
+        for (row in 0..17) {
+            for (column in 0..9) {
+                drawRect(
+                    Color(0xFFC8AC76),
+                    topLeft = Offset(w * (0.1f + column * 0.085f), h * (0.04f + row * 0.052f)),
+                    size = Size(unit, unit)
+                )
+            }
+        }
+        drawPixelArt(treePixels, centerX, h * 0.03f, unit, treePalette)
+        drawPixelArt(seekerBackPixels, centerX, h * 0.30f - 16 * unit, unit, characterPalette)
+        drawRect(Color.White, Offset(w * 0.06f, finishY), Size(w * 0.88f, unit * 2))
+        // 결승선은 체크 무늬, 출발선은 흰색 실선으로 구별한다.
+        for (index in 0..15) {
+            drawRect(
+                if (index % 2 == 0) Color(0xFF3C382E) else Color.White,
+                Offset(w * 0.06f + index * w * 0.88f / 16, finishY),
+                Size(w * 0.88f / 16, unit)
+            )
+        }
+        drawRect(Color.White, Offset(w * 0.06f, startY), Size(w * 0.88f, unit * 2))
+        // 발 위치를 선에 맞춘다. 정규화된 진행률 덕분에 모든 화면에서 같은 경로를 이동한다.
+        val feetY = startY + (finishY - startY) * playerPosition.coerceIn(0f, 1f)
+        drawPixelArt(playerPixels, centerX, feetY - playerPixels.size * unit, unit, characterPalette)
+    }
+}
+
+// 직접 만든 문자 격자를 도트로 변환한다. 점(.)은 투명한 칸이다.
+private fun DrawScope.drawPixelArt(
+    rows: List<String>, centerX: Float, top: Float, pixelSize: Float, palette: Map<Char, Color>
+) {
+    val left = centerX - rows.first().length * pixelSize / 2
+    rows.forEachIndexed { y, row ->
+        row.forEachIndexed { x, cell ->
+            palette[cell]?.let { color ->
+                drawRect(color, Offset(left + x * pixelSize, top + y * pixelSize), Size(pixelSize, pixelSize))
+            }
+        }
+    }
+}
+
+private val characterPalette = mapOf(
+    'H' to Color(0xFF382B26), 'S' to Color(0xFFF0BD8B),
+    'B' to Color(0xFF356AB7), 'R' to Color(0xFFB95343),
+    'P' to Color(0xFF303D54), 'W' to Color(0xFFF9EED4)
+)
+private val treePalette = mapOf(
+    'L' to Color(0xFF47753C), 'G' to Color(0xFF628F45), 'T' to Color(0xFF805131)
+)
+private val playerPixels = listOf(
+    "..HHHH..", ".HHHHHH.", ".HSSSSH.", "..SSSS..",
+    "..BBBB..", ".BBBBBB.", "S.BBBB.S", "S.BBBB.S",
+    "..PPPP..", "..P..P..", "..P..P..", ".WW..WW."
+)
+private val seekerBackPixels = listOf(
+    "..HHHH..", ".HHHHHH.", ".HHHHHH.", "..HHHH..",
+    "..RRRR..", ".RRRRRR.", "S.RRRR.S", "S.RRRR.S",
+    "..PPPP..", "..P..P..", "..P..P..", ".WW..WW."
+)
+private val treePixels = listOf(
+    ".....LLLLLL.....", "...LLGGGGLLLL...", "..LGGGGGGGGLLL..",
+    ".LLGGGGGGGGGLLL.", "LLGGGGGGGGGGLLLL", "LLGGGGGGGGGLLLLL",
+    ".LLLGGGGGGLLLLL.", "...LLLLLLLLLL...", "......TTTT......",
+    "......TTTT......", "......TTTT......", ".....TTTTTT....."
+)
