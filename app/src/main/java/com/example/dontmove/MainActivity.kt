@@ -28,8 +28,14 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun DontMoveApp() {
     var currentScreen by remember { mutableStateOf("main") }
+    var lastResult by remember { mutableStateOf<GameResult?>(null) }
 
-    BackHandler(enabled = currentScreen == "game") {
+    fun startGame() {
+        lastResult = null
+        currentScreen = "game"
+    }
+
+    BackHandler(enabled = currentScreen != "main") {
         currentScreen = "main"
     }
 
@@ -37,10 +43,20 @@ fun DontMoveApp() {
         val screenModifier = Modifier.fillMaxSize().padding(innerPadding)
         when (currentScreen) {
             "main" -> MainScreen(
-                onStartGame = { currentScreen = "game" },
+                onStartGame = { startGame() },
                 modifier = screenModifier
             )
             "game" -> GameScreen(
+                onBackToMain = { currentScreen = "main" },
+                onGameFinished = { result ->
+                    lastResult = result
+                    currentScreen = "result"
+                },
+                modifier = screenModifier
+            )
+            "result" -> ResultScreen(
+                result = checkNotNull(lastResult),
+                onRestart = { startGame() },
                 onBackToMain = { currentScreen = "main" },
                 modifier = screenModifier
             )

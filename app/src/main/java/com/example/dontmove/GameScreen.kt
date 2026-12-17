@@ -25,23 +25,17 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
 import kotlin.random.Random
 
-private enum class GameResult(val message: String) {
-    WIN("승리! 결승선에 도착했어요"),
-    CAUGHT("패배 · 술래가 볼 때 움직였어요"),
-    TIMEOUT("패배 · 제한 시간이 끝났어요")
-}
-
 @Composable
-fun GameScreen(onBackToMain: () -> Unit, modifier: Modifier = Modifier) {
+fun GameScreen(onBackToMain: () -> Unit, onGameFinished: (GameResult) -> Unit, modifier: Modifier = Modifier) {
     var session by remember { mutableStateOf(0) }
     // 재시작하면 이전 상태와 모든 LaunchedEffect를 함께 폐기한다.
     key(session) {
-        GameSession(onBackToMain, onRestart = { session += 1 }, modifier = modifier)
+        GameSession(onBackToMain, onGameFinished, onRestart = { session += 1 }, modifier = modifier)
     }
 }
 
 @Composable
-private fun GameSession(onBackToMain: () -> Unit, onRestart: () -> Unit, modifier: Modifier) {
+private fun GameSession(onBackToMain: () -> Unit, onGameFinished: (GameResult) -> Unit, onRestart: () -> Unit, modifier: Modifier) {
     // 상태는 이 화면에서 소유한다. Canvas에는 그리기에 필요한 값만 전달한다.
     var playerPosition by remember { mutableStateOf(0f) }
     var isMoving by remember { mutableStateOf(false) }
@@ -64,6 +58,8 @@ private fun GameSession(onBackToMain: () -> Unit, onRestart: () -> Unit, modifie
         gameResult = result
         isMoving = false
         Log.d("DontMove_Result", "RESULT=$result position=$playerPosition remaining=$remainingTime")
+        // 상위 화면에 결과만 전달한다. 게임 화면이 사라지면 모든 작업이 취소된다.
+        onGameFinished(result)
     }
 
     fun pauseGame(reason: String) {
